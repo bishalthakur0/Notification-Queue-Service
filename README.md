@@ -1,5 +1,11 @@
 # Notification Queue Service
 
+[![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-blue?logo=github)](https://github.com/bishalthakur0/Notification-Queue-Service)
+[![Java](https://img.shields.io/badge/Java-17-orange?logo=java)](https://www.oracle.com/java/)
+[![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.2.1-green?logo=spring)](https://spring.io/projects/spring-boot)
+
+🔗 **GitHub Repository**: [https://github.com/bishalthakur0/Notification-Queue-Service](https://github.com/bishalthakur0/Notification-Queue-Service)
+
 ## Objective
 A scalable, asynchronous backend service that sends email/SMS notifications using a queue-based architecture. This service decouples request ingestion from notification delivery, ensuring reliability and fault tolerance.
 
